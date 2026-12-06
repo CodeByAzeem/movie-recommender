@@ -1,17 +1,19 @@
 
-# 🎬 Movie Recommender System
+# Movie Recommender System
 
 A content-based Movie Recommender System built using Python and Streamlit. It recommends five movies similar to a user-selected movie and displays clickable movie posters fetched from The Movie Database (TMDB) API.
 
+🔗 **[Live Demo](https://film-suggest.streamlit.app/)**
+
 ## 🚀 Features
 
-- 🎥 **Movie Recommendations:** Recommends five similar movies based on the selected movie.
-- 🔍 **Movie Selection:** Select a movie from an interactive dropdown menu.
-- 🖼️ **Movie Posters:** Fetches movie posters using the TMDB API.
-- 🔗 **Clickable Posters:** Click a poster to open the movie's TMDB page.
-- ⚡ **Fast Recommendations:** Uses precomputed similarity scores for efficient recommendations.
-- 🎨 **Custom UI:** Dark-themed interface with red accents and styled movie titles.
-- 🌐 **Interactive Web App:** Simple and user-friendly interface built with Streamlit.
+- **Movie Recommendations:** Recommends five similar movies based on the selected movie.
+- **Movie Selection:** Select a movie from an interactive dropdown menu.
+- **Movie Posters:** Fetches movie posters using the TMDB API.
+- **Clickable Posters:** Click a poster to open the movie's TMDB page.
+- **Fast Recommendations:** Uses precomputed similarity scores for efficient recommendations.
+- **Custom UI:** Dark-themed interface with red accents and styled movie titles.
+- **Interactive Web App:** Simple and user-friendly interface built with Streamlit.
 
 ## 🛠️ Technologies Used
 
@@ -75,6 +77,12 @@ Activate it on Windows:
 venv\Scripts\activate
 ```
 
+Activate it on macOS/Linux:
+
+```bash
+source venv/bin/activate
+```
+
 ### 4. Install Dependencies
 
 ```bash
@@ -112,6 +120,7 @@ The application will open in your browser.
 **Azeem Ahmad**
 
 - GitHub: [CodeByAzeem](https://github.com/CodeByAzeem)
+- LinkedIn: [azeemahmad2312](https://www.linkedin.com/in/azeemahmad2312/)
 
 ## 📄 License
 
