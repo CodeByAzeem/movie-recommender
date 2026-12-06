@@ -1,5 +1,5 @@
 
-# Movie Recommender System
+# Movie Recommendation System
 
 A content-based Movie Recommender System built using Python and Streamlit. It recommends five movies similar to a user-selected movie and displays clickable movie posters fetched from The Movie Database (TMDB) API.
 
